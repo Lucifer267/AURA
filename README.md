@@ -35,7 +35,7 @@ Reminder to Install MISTRAL AI version 0.42 for this  Project.
 
 1. Clone the Repository:**
    bash
-   git clone https://github.com/SB2024-25/AURA
+   git clone 
    cd dynamic-viz-ai-dashboard
    
 
